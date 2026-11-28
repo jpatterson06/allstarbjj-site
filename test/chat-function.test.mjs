@@ -69,6 +69,7 @@ assert.ok(sys.includes('Promise membership terms'));
 assert.ok(sys.includes('Quote a rating, review count, student count'));
 assert.ok(sys.includes('Name any coach except Jamal'));
 assert.ok(sys.includes('$179 to $249'));
+assert.ok(sys.includes('$75 to $200'));
 // already-booked rule
 assert.ok(sys.includes('ALREADY BOOKED'));
 assert.match(sys, /already booked or scheduled a class, do NOT use the \[\[LEAD_FORM\]\] token and do not ask them to book again/);
@@ -76,12 +77,12 @@ assert.match(sys, /check their email for the confirmation/);
 assert.match(sys, /Only if they need to change or reschedule it, point them to \/trial\/ or tell them to call \(908\) 341-1131/);
 assert.ok(!JSON.stringify(j).includes('sk-test')); ok('request shape: model, max_tokens, no tools, system has Must-NOT rules');
 
-// pricing: only the range (plus $150 appearing solely inside a prohibition)
-const dollars = [...sys.matchAll(/\$\s?\d[\d,]*/g)].map((m) => m[0].replace(/\s/g, ''));
-const allowed = new Set(['$179', '$249', '$150']);
+// pricing: only the owner-approved ranges (membership $179-$249, private lessons $75-$200), plus $150 appearing solely inside a prohibition
+const dollars = [...sys.matchAll(/\$\s?\d+(?:,\d{3})*(?:\.\d+)?/g)].map((m) => m[0].replace(/\s/g, ''));
+const allowed = new Set(['$179', '$249', '$75', '$200', '$150']);
 for (const d of dollars) assert.ok(allowed.has(d), `unexpected price ${d}`);
 for (const line of sys.split('\n')) if (line.includes('$150')) assert.match(line, /not|NOT|Don't|Quote|Never/i, 'the $150 mention must be a prohibition: ' + line);
-assert.ok(!/about \$60|\$80|\$50/i.test(sys)); ok('system prompt has no pricing other than $179-$249 range');
+assert.ok(!/about \$60|\$80|\$50/i.test(sys)); ok('system prompt has no pricing other than the $179-$249 membership and $75-$200 private lesson ranges');
 assert.ok(!sys.includes('4.8') && !sys.includes('192 reviews') && !sys.includes('300+')); ok('conflicting facts (rating/student count) not in prompt');
 
 // CHAT_MODEL override + lead marker
