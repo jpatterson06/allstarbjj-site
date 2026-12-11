@@ -76,12 +76,14 @@ assert.match(sys, /check their email for the confirmation/);
 assert.match(sys, /Only if they need to change or reschedule it, point them to \/trial\/ or tell them to call \(908\) 341-1131/);
 assert.ok(!JSON.stringify(j).includes('sk-test')); ok('request shape: model, max_tokens, no tools, system has Must-NOT rules');
 
-// pricing: only the range (plus $150 appearing solely inside a prohibition)
-const dollars = [...sys.matchAll(/\$\s?\d[\d,]*/g)].map((m) => m[0].replace(/\s/g, ''));
-const allowed = new Set(['$179', '$249', '$150']);
+// Pricing: Jamal-approved membership and private-lesson ranges, plus the prohibited $150 value.
+assert.match(sys, /Memberships run \$179 to \$249 a month/);
+assert.match(sys, /Private lessons run \$75 to \$200 depending on the instructor/);
+const dollars = [...sys.matchAll(/\$\s?\d+(?:,\d{3})*(?:\.\d+)?/g)].map((m) => m[0].replace(/\s/g, ''));
+const allowed = new Set(['$179', '$249', '$75', '$200', '$150']);
 for (const d of dollars) assert.ok(allowed.has(d), `unexpected price ${d}`);
 for (const line of sys.split('\n')) if (line.includes('$150')) assert.match(line, /not|NOT|Don't|Quote|Never/i, 'the $150 mention must be a prohibition: ' + line);
-assert.ok(!/about \$60|\$80|\$50/i.test(sys)); ok('system prompt has no pricing other than $179-$249 range');
+assert.ok(!/about \$60|\$80|\$50/i.test(sys)); ok('system prompt permits only approved membership and private-lesson ranges; $150 remains prohibited');
 assert.ok(!sys.includes('4.8') && !sys.includes('192 reviews') && !sys.includes('300+')); ok('conflicting facts (rating/student count) not in prompt');
 
 // CHAT_MODEL override + lead marker
