@@ -241,9 +241,9 @@ export const knowledge: KItem[] = [
     slug: 'coach-jamal-patterson',
     navLabel: 'Who is Coach Jamal Patterson?',
     title: 'Who Is Coach Jamal Patterson? | AllStar Union NJ',
-    description: 'Coach Jamal Patterson is the founder and head instructor of AllStar Martial Arts in Union, NJ: 4th-degree BJJ black belt under Renzo Gracie.',
+    description: 'Coach Jamal Patterson is the founder and head instructor of AllStar Martial Arts in Union, NJ: 5th-degree BJJ black belt under Renzo Gracie.',
     q: 'Who is Coach Jamal Patterson?',
-    a: 'Jamal Patterson is the founder and head instructor of AllStar Martial Arts in Union, NJ. He is a 4th-degree Brazilian Jiu-Jitsu black belt under Renzo Gracie and an ADCC veteran. He is a former professional MMA fighter and has coached in Union since 2011.',
+    a: 'Jamal Patterson is the founder and head instructor of AllStar Martial Arts in Union, NJ. He is a 5th-degree Brazilian Jiu-Jitsu black belt under Renzo Gracie and an ADCC veteran. He is a former professional MMA fighter and has coached in Union since 2011.',
     sections: [
       { h: 'Background', items: ['Trained at the Renzo Gracie Academy in New York', 'ADCC veteran, the world championships of submission grappling', 'Former pro MMA fighter in the IFL and Bellator', 'UWC Light Heavyweight Champion', 'Wrestled at Blair Academy; played football and ran track at Colgate University'] },
       { h: 'Coaching', p: 'He has coached fighters from their first amateur fight into the UFC. His motto: coach first, salesperson never.' },

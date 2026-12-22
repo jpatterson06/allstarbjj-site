@@ -1,0 +1,62 @@
+---
+// Fact sheet — plain, accurate facts for people and AI assistants. Linked from the footer.
+// Keep every fact here in step with the rest of the site and public/llms.txt.
+import PageLayout from '../layouts/PageLayout.astro';
+
+const lastUpdated = 'December 22, 2026';
+---
+
+<PageLayout
+  title="AllStar Martial Arts Fact Sheet — Union, NJ"
+  description="Plain facts about AllStar Martial Arts in Union, NJ: programs, ages, hours, class times, pricing, the free 2-week trial and head instructor Jamal Patterson."
+  noindex={false}
+>
+  <section class="section-pad bg-white">
+    <div class="container-page max-w-3xl">
+      <div class="eyebrow">About AllStar</div>
+      <h1 class="text-3xl md:text-5xl text-brand-black mb-3">Fact Sheet</h1>
+      <p class="text-brand-gray text-sm mb-8">Last updated: {lastUpdated}</p>
+
+      <div class="prose-style space-y-5 text-brand-gray leading-relaxed">
+        <p>
+          AllStar Martial Arts is a family-owned martial arts school in Union, New Jersey, open since 2011. It teaches Brazilian Jiu-Jitsu, Muay Thai and MMA for adults, and martial arts for kids ages 4 to 13.
+        </p>
+
+        <h2 class="text-2xl text-brand-black mt-8 mb-3">Location and hours</h2>
+        <ul class="list-disc pl-6 space-y-1">
+          <li>1166 West Chestnut St, Union, NJ 07083, off Route 22, with free on-site parking</li>
+          <li>Phone: <a href="tel:+19083411131" class="text-brand-navy underline">(908) 341-1131</a></li>
+          <li>Email: <a href="mailto:info@allstarbjj.com" class="text-brand-navy underline">info@allstarbjj.com</a></li>
+          <li>Monday to Friday 9:00 AM to 9:00 PM, Saturday 9:00 AM to 1:00 PM, Sunday closed</li>
+        </ul>
+
+        <h2 class="text-2xl text-brand-black mt-8 mb-3">Programs</h2>
+        <ul class="list-disc pl-6 space-y-1">
+          <li><a href="/adult-bjj/" class="text-brand-navy underline">Brazilian Jiu-Jitsu</a>, gi and no-gi, ages 16 and up</li>
+          <li><a href="/adult-muay-thai/" class="text-brand-navy underline">Muay Thai</a>, ages 16 and up</li>
+          <li><a href="/adult-mma/" class="text-brand-navy underline">MMA</a>, ages 16 and up</li>
+          <li><a href="/kids/" class="text-brand-navy underline">Lions kids program</a>, ages 7 to 13</li>
+          <li><a href="/preschool/" class="text-brand-navy underline">Cubs preschool program</a>, ages 4 to 6</li>
+        </ul>
+        <p>Beginners are welcome in every program. Classes run early mornings, at lunchtime, in the evenings and on Saturday mornings. Kids classes run Monday to Thursday afternoons. See the <a href="/schedule/" class="text-brand-navy underline">class schedule</a> for exact times.</p>
+
+        <h2 class="text-2xl text-brand-black mt-8 mb-3">Pricing</h2>
+        <ul class="list-disc pl-6 space-y-1">
+          <li>Adult memberships: $179 to $249 a month, depending on the program</li>
+          <li>Kids memberships (Cubs and Lions): $199 a month</li>
+          <li>No contract</li>
+        </ul>
+
+        <h2 class="text-2xl text-brand-black mt-8 mb-3">Free trial</h2>
+        <p>
+          New students can train free for 2 weeks: unlimited classes, no contract and no credit card. Book it with the online form on any page of this site, or ask through the chat. Start on the <a href="/trial/" class="text-brand-navy underline">free trial page</a>.
+        </p>
+
+        <h2 class="text-2xl text-brand-black mt-8 mb-3">Head instructor</h2>
+        <p>
+          Jamal "The Suit" Patterson founded AllStar in 2011. He is a 5th-degree Brazilian Jiu-Jitsu black belt under Renzo Gracie, an ADCC veteran and a former pro MMA fighter who competed in the IFL, Bellator and UWC, where he won the Light Heavyweight title. More on the <a href="/about-us/" class="text-brand-navy underline">About page</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+</PageLayout>
