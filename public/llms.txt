@@ -4,11 +4,11 @@ AllStar Martial Arts is a family-owned martial arts school located at 1166 West 
 
 ## What We Offer
 
-- **Adult Brazilian Jiu-Jitsu (BJJ)** — Ages 16+. All levels welcome. Beginners welcome. Classes weekday evenings and Saturday mornings.
-- **Adult Muay Thai** — Ages 16+. Real striking, pad work, and conditioning. No prior experience needed.
-- **Adult MMA** — Ages 16+. BJJ, Muay Thai and wrestling combined. Beginners welcome.
-- **Kickboxing** — Ages 16+. Our kickboxing is Muay Thai: striking and conditioning. Beginners welcome.
-- **Self-Defense** — Ages 16+. Practical Brazilian Jiu-Jitsu for real situations. Leverage over strength; works at any size or age.
+- **Adult Brazilian Jiu-Jitsu (BJJ)** — Ages 14+. All levels welcome. Beginners welcome. Classes weekday evenings and Saturday mornings.
+- **Adult Muay Thai** — Ages 14+. Real striking, pad work, and conditioning. No prior experience needed.
+- **Adult MMA** — Ages 14+. BJJ, Muay Thai and wrestling combined. Beginners welcome.
+- **Kickboxing** — Ages 14+. Our kickboxing is Muay Thai: striking and conditioning. Beginners welcome.
+- **Self-Defense** — Ages 14+. Practical Brazilian Jiu-Jitsu for real situations. Leverage over strength; works at any size or age.
 - **BJJ for Women** — Women's Brazilian Jiu-Jitsu for fitness, self-defense, and confidence. All levels.
 - **Lions Kids BJJ** — Ages 7–13. Real Brazilian Jiu-Jitsu for children. Taught safely, with no striking.
 - **Cubs Preschool Martial Arts** — Ages 4–7. Structure, listening, and movement. First martial arts experience.
@@ -53,7 +53,7 @@ Primarily serves Union County and Essex County, NJ. Students regularly commute f
 
 ## Knowledge (answer pages)
 
-- Knowledge hub: https://allstarbjj.com/knowledge/ — index of plain-language answers about BJJ, Muay Thai, MMA, kids classes, cost and the free trial
+- Knowledge hub: https://allstarbjj.com/knowledge/ — index of plain-language answers about BJJ, Muay Thai, kickboxing, MMA, kids classes, self-defense, cost and the free trial, grouped by program
 - https://allstarbjj.com/knowledge/what-is-brazilian-jiu-jitsu/ — What is Brazilian Jiu-Jitsu and who is it for?
 - https://allstarbjj.com/knowledge/bjj-for-beginners/ — Is BJJ good for beginners, and do I need experience?
 - https://allstarbjj.com/knowledge/bjj-vs-muay-thai-vs-mma/ — What is the difference between BJJ, Muay Thai and MMA?
@@ -67,6 +67,16 @@ Primarily serves Union County and Essex County, NJ. Students regularly commute f
 - https://allstarbjj.com/knowledge/what-to-bring-to-bjj/ — What should I bring to my first BJJ class?
 - https://allstarbjj.com/knowledge/where-is-allstar-martial-arts/ — Where is AllStar Martial Arts, and which towns do students come from?
 - https://allstarbjj.com/knowledge/coach-jamal-patterson/ — Who is Coach Jamal Patterson?
+- https://allstarbjj.com/knowledge/what-is-muay-thai/ — What is Muay Thai, and who is it for?
+- https://allstarbjj.com/knowledge/first-muay-thai-class/ — What happens in a first Muay Thai class?
+- https://allstarbjj.com/knowledge/what-to-bring-to-muay-thai/ — What should I bring to my first Muay Thai class?
+- https://allstarbjj.com/knowledge/muay-thai-beginners-sparring/ — Do beginners get hit in Muay Thai?
+- https://allstarbjj.com/knowledge/mma-for-beginners/ — Do I need experience to start MMA?
+- https://allstarbjj.com/knowledge/do-i-have-to-fight-mma/ — Do I have to fight or spar to train MMA?
+- https://allstarbjj.com/knowledge/best-age-kids-martial-arts/ — What is the best age for a child to start martial arts?
+- https://allstarbjj.com/knowledge/shy-or-active-child-martial-arts/ — Is martial arts good for a shy or very active child?
+- https://allstarbjj.com/knowledge/first-kids-martial-arts-class/ — What happens in a first Cubs or Lions class?
+- https://allstarbjj.com/knowledge/which-class-fits-my-goal/ — Kickboxing, self-defense, BJJ or MMA: which class fits my goal?
 
 ## Pages
 

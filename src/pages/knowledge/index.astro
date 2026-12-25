@@ -1,9 +1,9 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
 import CTA from '../../components/CTA.astro';
-import { knowledge } from '../../lib/knowledge';
+import { knowledge, groups, bySlug } from '../../lib/knowledge';
 const title = 'Martial Arts Knowledge Center | AllStar Union NJ';
-const description = 'Straight answers about BJJ, Muay Thai, MMA, kids classes, cost and the free trial from AllStar Martial Arts in Union, NJ.';
+const description = 'Straight answers about BJJ, Muay Thai, kickboxing, MMA, kids classes, self-defense and the free trial from AllStar Martial Arts in Union, NJ.';
 const list = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
@@ -27,13 +27,24 @@ const list = {
       <div class="eyebrow">AllStar Martial Arts, Union NJ</div>
       <h1 class="text-3xl md:text-5xl text-brand-black mb-4">Martial Arts Knowledge Center</h1>
       <p class="text-lg text-brand-gray leading-relaxed mb-8">
-        One question per page, answered straight. Start with the <a href="/trial/" class="underline font-semibold">free 2-week trial</a> or explore <a href="/adult-bjj/" class="underline font-semibold">adult BJJ</a>.
+        One question per page, answered straight, grouped by program. New here? Start with the <a href="/trial/" class="underline font-semibold">free 2-week trial</a>.
       </p>
-      <ul class="space-y-3">
-        {knowledge.map((k) => (
-          <li><a href={`/knowledge/${k.slug}/`} class="text-xl text-brand-navy underline font-semibold">{k.q}</a></li>
+      <nav aria-label="Knowledge topics" class="flex flex-wrap gap-2 mb-10">
+        {groups.map((g) => (
+          <a href={`#${g.id}`} class="bg-brand-gray-light border border-gray-200 hover:border-brand-navy text-brand-black px-4 py-2 rounded-md text-sm font-bold">{g.title}</a>
         ))}
-      </ul>
+      </nav>
+      {groups.map((g) => (
+        <section id={g.id} class="mb-10 scroll-mt-24">
+          <h2 class="text-2xl md:text-3xl text-brand-black mb-4">{g.title}</h2>
+          <ul class="space-y-3">
+            {g.slugs.map((s) => bySlug[s]).filter(Boolean).map((k) => (
+              <li><a href={`/knowledge/${k.slug}/`} class="text-xl text-brand-navy underline font-semibold">{k.q}</a></li>
+            ))}
+          </ul>
+          <p class="mt-4 text-brand-gray"><a href={g.programHref} class="underline font-semibold">{g.programLabel}</a></p>
+        </section>
+      ))}
     </div>
   </section>
   <CTA headline="Try It Free" sub="2 weeks of unlimited classes. No credit card. No contract." />
