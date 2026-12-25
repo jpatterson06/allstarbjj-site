@@ -23,7 +23,7 @@ const adjacentTowns = town.adjacentSlugs
 
 const faqs = [
   { q: `How far is the gym from ${town.name}?`, a: `About ${town.driveMin === 0 ? 'right here in Union' : `${town.driveMin} minutes ${town.driveDirection}`}. Free parking on-site at 1166 West Chestnut St.` },
-  { q: "What's included in the free trial?", a: "Two weeks of unlimited classes — adults can try BJJ, Muay Thai, and MMA. Kids can try Cubs (4–6) or Lions (7–13). Use of a gi and gear during the trial. Pre-class consultation with Coach Jamal or a senior instructor. No card required to start." },
+  { q: "What's included in the free trial?", a: "Two weeks of unlimited classes — adults can try BJJ, Muay Thai, and MMA. Kids can try Cubs (4–7) or Lions (7–13). Use of a gi and gear during the trial. Pre-class consultation with Coach Jamal or a senior instructor. No card required to start." },
   { q: "What if my kid has never trained?", a: "Most kids walk in untrained. We have a structured beginner curriculum. The first few classes are about getting comfortable. By month two, your kid is part of the room." },
   { q: "Will I be the only beginner?", a: "No. There are always new students starting. We pair beginners with experienced training partners who guide rather than test. The room is calibrated for it." },
   { q: "I'm in my 40s/50s — too late?", a: "We have students in their 50s and 60s. BJJ rewards technique over strength, so age is less of a factor than people assume. You set the pace." },
@@ -90,7 +90,7 @@ const trialTitle = trialTitleOptions.find((t) => t.length <= 60) ?? trialTitleOp
           <div class="text-brand-navy font-bold text-sm mt-3 uppercase tracking-wider">Learn more →</div>
         </a>
         <a href="/preschool/" class="block bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow border-t-4 border-brand-gold">
-          <h3 class="text-xl text-brand-black mb-2">Cubs (Kids 4–6)</h3>
+          <h3 class="text-xl text-brand-black mb-2">Cubs (Kids 4–7)</h3>
           <p class="text-brand-gray text-sm leading-relaxed">Age-appropriate fun + structure. Confidence, listening, coordination.</p>
           <div class="text-brand-navy font-bold text-sm mt-3 uppercase tracking-wider">Learn more →</div>
         </a>

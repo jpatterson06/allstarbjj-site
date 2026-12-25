@@ -58,7 +58,7 @@ The bot should NOT quote any item on this list until Jamal picks the right answe
 - **What it is:** 2 weeks of unlimited classes. Free.
 - **No** credit card. **No** contract. No commitment. If it's not for you, you owe nothing.
 - **Gear:** A gi and any gear needed are provided during the trial.
-- **Who:** Adults can sample Adult BJJ, Muay Thai and MMA. Kids try their age group: Cubs (4–6) or Lions (7–13).
+- **Who:** Adults can sample Adult BJJ, Muay Thai and MMA. Kids try their age group: Cubs (4–7) or Lions (7–13).
 - **What to bring:** Comfy athletic clothes, a water bottle.
 - **Beginners:** No experience needed. Most students start at zero.
 - **How to book:**
@@ -120,7 +120,7 @@ The bot should NOT quote any item on this list until Jamal picks the right answe
 - **Gear:** Nothing for the trial. A gi after they commit (price: Confirm #7).
 - **Pages:** /kids/, /kids-bjj/
 
-### Cubs: Preschool Martial Arts (ages 4–6)
+### Cubs: Preschool Martial Arts (ages 4–7)
 - **What it is:** First martial arts experience. Games, coordination, listening, confidence, intro grappling. No striking, no rough rolling.
 - **Class (same every time):** Bow in, warm-up games, one technique, mat game, bow out. About 30–40 minutes.
 - **Belts:** Stripes on a white belt. At age 7 they move up to Lions.
@@ -133,7 +133,7 @@ The bot should NOT quote any item on this list until Jamal picks the right answe
 - **Page:** /after-school/
 
 ### Summer Camp
-- Kids about 4–12 (see Confirm #11). Cubs (4–6) and Lions (7–12) in separate groups.
+- Kids about 4–12 (see Confirm #11). Cubs (4–7) and Lions (7–12) in separate groups.
 - Day includes: warm-up, BJJ or Muay Thai basics, games, and a life-skills segment.
 - Bring: comfy clothes, sneakers, water bottle, lunch or snack. Loaner gear provided.
 - Small groups. Trial day possible: call (908) 341-1131.
@@ -189,7 +189,7 @@ Also has pages for: Clark, Garwood, Linden, New Providence, Rahway, Scotch Plain
 
 **Are women welcome? Is it safe training with men?** Yes. Women train in every program. Partners are paired carefully and the culture is respectful.
 
-**What's the difference between Cubs and Lions?** Cubs (4–6) is game-based, shorter classes, one move per class. Lions (7–13) is real BJJ technique with 2–3 techniques per class and controlled rolling. Cubs move up at age 7.
+**What's the difference between Cubs and Lions?** Cubs (4–7) is game-based, shorter classes, one move per class. Lions (7–13) is real BJJ technique with 2–3 techniques per class and controlled rolling. Cubs move up at age 7.
 
 **My kid is shy / high-energy / on the spectrum. Is that okay?** Yes. The gym works with every kind of kid. Consistent structure and patient coaches help. For camp, call first to talk it through.
 
