@@ -27,7 +27,7 @@ export const knowledge: KItem[] = [
     a: 'Brazilian Jiu-Jitsu (BJJ) is a grappling martial art with no striking. It uses leverage, body position and submissions, so technique matters more than strength. At AllStar Martial Arts in Union, NJ, adults 16 and up of every level can train, and beginners are welcome.',
     sections: [
       { h: 'How BJJ works', p: 'You learn to control a partner on the ground, escape bad positions and finish with submissions. Tapping stops the action immediately, so training stays controlled.' },
-      { h: 'Who trains at AllStar', items: ['Adults 16 and up, all levels', 'Women train in the same classes as men', 'Students in their 50s and 60s', 'Kids through Cubs (ages 4 to 6) and Lions (ages 7 to 13)'] },
+      { h: 'Who trains at AllStar', items: ['Adults 16 and up, all levels', 'Women train in the same classes as men', 'Students in their 50s and 60s', 'Kids through Cubs (ages 4 to 7) and Lions (ages 7 to 13)'] },
       { h: 'Do I have to compete?', p: 'No. Competing is optional, and most adults never compete.' },
     ],
     faqs: [
@@ -152,7 +152,7 @@ export const knowledge: KItem[] = [
     q: 'What is the free 2-week trial at AllStar?',
     a: 'The free trial is 2 weeks of unlimited classes at AllStar Martial Arts in Union, NJ. There is no credit card, no contract and no commitment. A gi and any gear needed are provided. If it is not for you, you owe nothing.',
     sections: [
-      { h: 'What you can try', items: ['Adults: Adult BJJ, Muay Thai and MMA', 'Kids: their age group, Cubs (4 to 6) or Lions (7 to 13)'] },
+      { h: 'What you can try', items: ['Adults: Adult BJJ, Muay Thai and MMA', 'Kids: their age group, Cubs (4 to 7) or Lions (7 to 13)'] },
       { h: 'How to book', items: ['Fill out the form on allstarbjj.com, or call (908) 341-1131', 'Pick a date and time on the online calendar', 'The team reaches out to confirm your first class'] },
       { h: 'What to bring', p: 'Comfortable athletic clothes and a water bottle.' },
     ],
@@ -183,12 +183,12 @@ export const knowledge: KItem[] = [
   {
     slug: 'kids-bjj-classes',
     navLabel: 'Kids BJJ: Cubs and Lions',
-    title: 'Kids BJJ in Union, NJ: Cubs (4-6), Lions (7-13)',
-    description: 'AllStar kids programs in Union, NJ: Cubs for ages 4 to 6 and Lions for ages 7 to 13. Free 2-week trial, no contract, parents watch from the lobby.',
+    title: 'Kids BJJ in Union, NJ: Cubs (4-7), Lions (7-13)',
+    description: 'AllStar kids programs in Union, NJ: Cubs for ages 4 to 7 and Lions for ages 7 to 13. Free 2-week trial, no contract, parents watch from the lobby.',
     q: 'What kids BJJ classes does AllStar offer?',
-    a: 'AllStar Martial Arts in Union, NJ offers two kids programs. Cubs is for ages 4 to 6, with games, listening skills and intro grappling. Lions is for ages 7 to 13, with real BJJ technique taught safely. There is no striking in either program. Both start with a free trial.',
+    a: 'AllStar Martial Arts in Union, NJ offers two kids programs. Cubs is for ages 4 to 7, with games, listening skills and intro grappling. Lions is for ages 7 to 13, with real BJJ technique taught safely. There is no striking in either program. Both start with a free trial.',
     sections: [
-      { h: 'Cubs, ages 4 to 6', items: ['Bow in, warm-up games, one technique, a mat game, bow out', 'About 30 to 40 minutes', 'No striking and no rough rolling', 'Kids move up to Lions at age 7'] },
+      { h: 'Cubs, ages 4 to 7', items: ['Bow in, warm-up games, one technique, a mat game, bow out', 'About 30 to 40 minutes', 'No striking and no rough rolling', 'Kids move up to Lions at age 7'] },
       { h: 'Lions, ages 7 to 13', items: ['Takedowns, escapes, positions and submissions taught safely', 'About 45 to 60 minutes', 'Controlled, supervised rolling; coaches decide when a kid is ready for more', 'Belts: white, grey, yellow, orange, green, then adult ranks'] },
       { h: 'Class times', p: 'Kids classes run weekday afternoons and Saturday mornings. Times change by session, so the team confirms your child\'s exact class when you book.' },
       { h: 'Parents', p: 'Parents can watch from the lobby. Free on-site parking is available for drop-off and pick-up.' },
