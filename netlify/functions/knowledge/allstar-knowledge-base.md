@@ -20,7 +20,7 @@ The bot should NOT quote any item on this list until Jamal picks the right answe
 | 6 | **Years in business** | "Since 2011" (everywhere). about-us says "over the last 13 years" in one spot and "15 years" in another. trial page says "15+ years in Union." | "Since 2011." |
 | 7 | **Gi price** | Kids: "about $60" (kids/index), "about $50" (preschool). Adults: "about $80–150" (adult-bjj, bjj-for-women). | "You don't need one for the trial. The team will tell you about uniforms after." |
 | 8 | **Contracts and cancelling** | "No contract" on the trial (everywhere). union: "No long-term contracts required." about-us: "No 12-month contracts on the way in." schedule.astro: "Cancel Anytime." | Bot only says: the trial has no contract and no card. It says nothing about membership contract terms or cancelling. |
-| 9 | **Class length** | Cubs: "30 minutes" (kids-bjj) vs "30–40 minutes" (preschool, cranford-after-school). Lions: "45–60 min" (preschool), "45–50 min" (cranford-after-school), about 55 min by the class outline (kids/index). | Cubs "about 30–40 minutes." Lions "about 45–60 minutes." |
+| 9 | **Class length** | Cubs: "30 minutes" (kids-bjj) vs "30–40 minutes" (preschool, cranford-after-school). Lions: "45–60 min" (preschool), "45–50 min" (cranford-after-school), about 55 min by the class outline (kids/index). | Cubs "about 45 minutes" (confirmed by Jamal 2026-12-25). Lions "about 45–60 minutes." |
 | 10 | **Kids sparring** | kids-bjj: Lions do "controlled live sparring." springfield-case-study: "no sparring until they're ready." preschool: Lions do "positional rolling, light sparring." | "Lions do controlled, supervised rolling. Coaches decide when a kid is ready for more." |
 | 11 | **Summer camp** | Ages 4–12 (page title, FAQ) vs 4–13 (service schema on same page). No dates, hours, price or registration details. Page says "all-day" in schema only. | "Camp is for kids about 4–12. Call (908) 341-1131 for dates, hours and signup." |
 | 12 | **Adult schedule by program** | Adult classes Mon–Fri 6, 7 and 8 PM and Sat 10 AM and 12 PM [union.astro]. The site never says which program runs at which time (BJJ vs Muay Thai vs MMA). | Give the general times, then "the team confirms which class fits you." |
@@ -70,7 +70,7 @@ The bot should NOT quote any item on this list until Jamal picks the right answe
 ## 3. Programs
 
 ### Adult Brazilian Jiu-Jitsu (flagship)
-- **Who:** Adults 16+. All levels. Beginners welcome. Women train in the same classes.
+- **Who:** Adults 14+. All levels. Beginners welcome. Women train in the same classes.
 - **What it is:** Grappling. No striking. Leverage, position and submissions. Technique over strength.
 - **Class (first 6 months, Fundamentals):** 10 min warm-up (shrimping, rolls), 35 min technique with a partner, 15 min live rolling at controlled intensity. After about 6 months you can join general classes with open rolling. Beginners are paired with experienced partners who "guide rather than test."
 - **Schedule:** Weekday evenings at 6, 7 and 8 PM, plus Saturday mornings. (See Confirm #12.)
@@ -79,25 +79,25 @@ The bot should NOT quote any item on this list until Jamal picks the right answe
 - **Page:** /adult-bjj/
 
 ### Adult Muay Thai (also sold as "Kickboxing")
-- **Who:** Adults 16+. Beginners welcome. Many students over 45.
+- **Who:** Adults 14+. Beginners welcome. Many students over 45.
 - **What it is:** Striking with fists, elbows, knees and shins, plus the clinch. Pad work and conditioning. AllStar's "kickboxing" is Muay Thai.
 - **Class:** Warm-up 10–15 min (jump rope, shadowboxing), technique 20–30 min, pad work 15–20 min, conditioning and cooldown 5–10 min.
-- **Sparring:** No sparring the first 6 months. Only if you want to after that. Most adults never spar.
+- **Sparring:** Only for experienced members whom the coaches approve. Most adults never spar.
 - **First 90 days:** Stance and footwork, jab and cross, round kicks, teep, clinch entries, pad-holding.
 - **Schedule:** Weekday evenings. (See Confirm #12.)
 - **Gear:** Hand wraps and gloves (always). Provided during trial.
 - **Pages:** /adult-muay-thai/, /kickboxing/
 
 ### Adult MMA
-- **Who:** Adults 16+. Beginners welcome. No wrestling background needed.
+- **Who:** Adults 14+. Beginners welcome. No wrestling background needed.
 - **What it is:** BJJ, Muay Thai and wrestling combined. Classes connect clinch to takedown to ground.
 - **Suggested path:** Year 1 build a BJJ base (2–3 BJJ + 1 Muay Thai a week). Year 2 add Muay Thai (2 + 2). Year 3+ add MMA classes. Some go faster or slower.
-- **Sparring:** Not for months, and you can opt out.
+- **Sparring:** Only for experienced members whom the coaches approve.
 - **Competing:** Optional. For people who want to compete, AllStar has taken fighters from first amateur match to pro and into the UFC.
 - **Page:** /adult-mma/
 
 ### Self-Defense (through BJJ)
-- **Who:** Adults 16+, any size or age. Non-competitive.
+- **Who:** Adults 14+, any size or age. Non-competitive.
 - **What it is:** Practical BJJ: escape bad positions first, then get on top, then control.
 - **Roughly:** Months 1–2 escapes, months 2–4 top control, months 4–6 submissions.
 - **Where it's taught:** Inside adult BJJ classes (see Confirm #13).
@@ -122,7 +122,7 @@ The bot should NOT quote any item on this list until Jamal picks the right answe
 
 ### Cubs: Preschool Martial Arts (ages 4–7)
 - **What it is:** First martial arts experience. Games, coordination, listening, confidence, intro grappling. No striking, no rough rolling.
-- **Class (same every time):** Bow in, warm-up games, one technique, mat game, bow out. About 30–40 minutes.
+- **Class (same every time):** Bow in, warm-up games, one technique, mat game, bow out. About 45 minutes.
 - **Belts:** Stripes on a white belt. At age 7 they move up to Lions.
 - **Schedule:** Weekday afternoons and Saturday mornings. (Exact times: see Confirm #1.)
 - **Parents:** Welcome to stay and watch from the lobby.
@@ -181,7 +181,7 @@ Also has pages for: Clark, Garwood, Linden, New Providence, Rahway, Scotch Plain
 
 **Will I get hurt?** Every sport has some risk. The gym controls intensity, doesn't put new students in hard rolling or sparring, and uses proper gear. BJJ has no striking, and tapping stops the action immediately.
 
-**Do I have to spar or compete?** No. No sparring in your first 6 months of Muay Thai or MMA, and it's optional after. Most adults never compete.
+**Do I have to spar or compete?** No. Sparring is only for experienced members whom the coaches approve, and most adults never compete.
 
 **Can I train more than one program?** Yes. Many students cross-train BJJ and Muay Thai. The trial covers all adult programs.
 
