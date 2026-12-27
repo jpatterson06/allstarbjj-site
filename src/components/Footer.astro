@@ -4,9 +4,12 @@ const programs = [
   { href: '/adult-bjj/',       label: 'Brazilian Jiu Jitsu' },
   { href: '/adult-muay-thai/', label: 'Muay Thai' },
   { href: '/adult-mma/',       label: 'MMA' },
+  { href: '/kickboxing/',      label: 'Kickboxing' },
   { href: '/self-defense/',    label: 'Self Defense' },
   { href: '/kids/',            label: 'Kids Martial Arts' },
   { href: '/preschool/',       label: 'Preschool Martial Arts' },
+  { href: '/after-school/',    label: 'After-School Program' },
+  { href: '/summer-camp/',     label: 'Summer Camp' },
   { href: '/knowledge/',       label: 'Knowledge Center' },
 ];
 // Matches the service area on the Google Business Profile (checked 2026-12-27).
@@ -43,9 +46,6 @@ const serveLinks = [
   { href: '/summit/',              label: 'Summit' },
   { href: '/kenilworth/',          label: 'Kenilworth' },
   { href: '/garwood/',             label: 'Garwood' },
-  { href: '/kickboxing/',          label: 'Kickboxing' },
-  { href: '/after-school/',        label: 'After-School Program' },
-  { href: '/summer-camp/',         label: 'Summer Camp' },
 ];
 ---
 
@@ -99,10 +99,10 @@ const serveLinks = [
     </div>
   </div>
 
-  <!-- Areas we serve — sitewide internal links to town, program and seasonal pages -->
+  <!-- Town pages — sitewide internal links to the town pages -->
   <div class="border-t border-gray-800">
     <div class="container-page py-8">
-      <div class="font-display text-lg uppercase text-brand-gold mb-4 tracking-wider">Areas We Serve</div>
+      <div class="font-display text-lg uppercase text-brand-gold mb-4 tracking-wider">Town Pages</div>
       <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {serveLinks.map((t) => (
           <li><a href={t.href} class="text-gray-300 hover:text-white transition-colors">{t.label}</a></li>
