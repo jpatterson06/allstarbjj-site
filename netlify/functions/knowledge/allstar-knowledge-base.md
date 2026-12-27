@@ -106,6 +106,7 @@ The bot should NOT quote any item on this list until Jamal picks the right answe
 ### BJJ for Women
 - There is **no separate women's class**. Women train in the same classes as men. Partners are paired carefully, especially for beginners. Women at every belt level train here. If you want to ease in slowly, the gym can accommodate.
 - **Page:** /bjj-for-women/
+- **Self-defense for women:** taught inside the adult BJJ classes for now. A separate women's self-defense class is planned but has not started, so don't offer a date or booking for it. Page: /knowledge/self-defense-for-women/
 
 ### BJJ Over 40
 - Students in their 50s and 60s train here. Many started after 40. You set the pace. No hard rolling for new students.

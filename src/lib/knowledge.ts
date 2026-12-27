@@ -111,6 +111,23 @@ export const knowledge: KItem[] = [
     related: ['what-is-brazilian-jiu-jitsu', 'bjj-for-women', 'first-bjj-class'],
   },
   {
+    slug: 'self-defense-for-women',
+    navLabel: 'Do you teach self-defense for women?',
+    title: 'Self-Defense for Women in Union, NJ | AllStar Martial Arts',
+    description: 'Women learn self-defense in the adult BJJ classes at AllStar in Union, NJ. Escapes first, careful partner pairing, beginners welcome.',
+    q: 'Do you teach self-defense for women?',
+    a: 'Yes. At AllStar Martial Arts in Union, NJ, women learn self-defense in the adult BJJ classes, alongside everyone else. The training starts with escapes from bad positions and relies on leverage rather than strength. A separate women\'s self-defense class is planned for the future.',
+    sections: [
+      { h: 'How it works now', p: 'There is no separate women\'s class yet. Women join the adult BJJ classes, where self-defense is part of the curriculum.' },
+      { h: 'What to expect', items: ['Escapes first, then getting on top and controlling', 'Careful partner pairing for beginners', 'No experience or fitness level needed', 'Adults 14 and up'] },
+    ],
+    faqs: [
+      { q: 'Is there a women-only self-defense class?', a: 'Not yet. One is planned. For now, self-defense is taught in the adult BJJ classes.' },
+    ],
+    learnMore: [{ href: '/self-defense/', label: 'Self-defense at AllStar' }, { href: '/bjj-for-women/', label: 'BJJ for women at AllStar' }],
+    related: ['bjj-for-women', 'bjj-for-self-defense', 'free-trial'],
+  },
+  {
     slug: 'bjj-for-women',
     navLabel: 'Is BJJ good for women?',
     title: 'BJJ for Women in Union, NJ | AllStar Martial Arts',
@@ -452,5 +469,5 @@ export const groups: KGroup[] = [
   { id: 'muay-thai', title: 'Muay Thai and kickboxing', programHref: '/adult-muay-thai/', programLabel: 'Adult Muay Thai at AllStar', slugs: ['what-is-muay-thai', 'first-muay-thai-class', 'what-to-bring-to-muay-thai', 'muay-thai-beginners-sparring', 'bjj-vs-muay-thai-vs-mma'] },
   { id: 'mma', title: 'MMA', programHref: '/adult-mma/', programLabel: 'Adult MMA at AllStar', slugs: ['mma-for-beginners', 'do-i-have-to-fight-mma'] },
   { id: 'kids', title: 'Kids', programHref: '/kids/', programLabel: 'Kids martial arts at AllStar', slugs: ['kids-bjj-classes', 'best-age-kids-martial-arts', 'shy-or-active-child-martial-arts', 'first-kids-martial-arts-class'] },
-  { id: 'self-defense', title: 'Self-defense and choosing a class', programHref: '/self-defense/', programLabel: 'Self-defense at AllStar', slugs: ['bjj-for-self-defense', 'which-class-fits-my-goal'] },
+  { id: 'self-defense', title: 'Self-defense and choosing a class', programHref: '/self-defense/', programLabel: 'Self-defense at AllStar', slugs: ['bjj-for-self-defense', 'self-defense-for-women', 'which-class-fits-my-goal'] },
 ];
