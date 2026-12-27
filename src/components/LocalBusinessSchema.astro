@@ -14,7 +14,8 @@ export interface Props {
 const {
   city,
   address = "1166 West Chestnut St, Union, NJ 07083",
-  areaServed = [city, "Union", "Springfield", "Cranford", "Westfield", "Mountainside", "Maplewood", "South Orange", "Millburn", "Short Hills", "Roselle Park", "Summit", "Chatham", "Livingston", "Kenilworth", "Clark", "Garwood", "Linden", "New Providence", "Rahway", "Scotch Plains"],
+  // Matches the service area on the Google Business Profile (checked 2026-12-27).
+  areaServed = ["Union", "Springfield", "Kenilworth", "Roselle Park", "Roselle", "Cranford", "Garwood", "Mountainside", "Westfield", "Hillside", "Elizabeth", "Irvington", "Maplewood", "Millburn", "Short Hills", "Summit", "Watchung"],
   description = `Martial arts classes in ${city} - Brazilian Jiu Jitsu, Muay Thai, MMA, and Kids programs at AllStar Martial Arts.`,
   latitude = 40.6925196,
   longitude = -74.2863264
@@ -23,9 +24,9 @@ const {
 const schema = {
   "@context": "https://schema.org",
   "@type": "MartialArtsSchool",
-  "name": `AllStar Martial Arts - ${city}`,
+  "name": "AllStar Martial Arts",
   "description": description,
-  "url": `https://allstarbjj.com/${city.toLowerCase().replace(/\s+/g, '-')}`,
+  "url": "https://allstarbjj.com",
   "telephone": "+1-908-341-1131",
   "email": "info@allstarbjj.com",
   "image": "https://allstarbjj.com/images/adult-bjj-hero.jpg",
@@ -43,15 +44,8 @@ const schema = {
     "longitude": longitude
   },
   "hasMap": "https://maps.app.goo.gl/cBJKvZMvtEjfTgNY9",
-  "areaServed": areaServed,
-  "priceRange": "$$",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.6",
-    "reviewCount": "192",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
+  "areaServed": areaServed.map((name) => ({ "@type": "City", "name": name, "containedInPlace": { "@type": "State", "name": "New Jersey" } })),
+  "priceRange": "$$"
 };
 ---
 

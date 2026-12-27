@@ -126,7 +126,8 @@ const testimonialsSchema = {
 };
 ---
 
-{showSchema && (
+{/* Rating schema turned off Dec 27, 2026: it claimed 4.8 stars, which didn't match the Google profile (4.7 from 207 reviews). */}
+{false && showSchema && (
   <script type="application/ld+json" set:html={JSON.stringify(testimonialsSchema)} />
 )}
 
