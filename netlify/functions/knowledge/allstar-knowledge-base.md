@@ -168,10 +168,8 @@ The only location is in Union. Students come from Union and Essex County, includ
 | Millburn / Short Hills | ~12 min via Vauxhall Rd |
 | Maplewood | ~15 min via Springfield Ave |
 | Summit | ~15 min via Route 24 |
-| Chatham | ~18 min via Route 24 west |
-| Livingston | ~18 min via Eisenhower Pkwy |
 
-Also has pages for: Clark, Garwood, Linden, New Providence, Rahway, Scotch Plains, South Orange (no drive times listed).
+Also serves Roselle, Garwood, Hillside, Elizabeth, Irvington and Watchung (no drive times listed). This list matches the Google Business Profile service area (checked 2026-12-27).
 
 ## 6. FAQs (deduplicated, best answer)
 

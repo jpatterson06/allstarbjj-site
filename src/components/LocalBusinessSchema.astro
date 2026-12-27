@@ -14,7 +14,8 @@ export interface Props {
 const {
   city,
   address = "1166 West Chestnut St, Union, NJ 07083",
-  areaServed = [city, "Union", "Springfield", "Cranford", "Westfield", "Mountainside", "Maplewood", "South Orange", "Millburn", "Short Hills", "Roselle Park", "Summit", "Chatham", "Livingston", "Kenilworth", "Clark", "Garwood", "Linden", "New Providence", "Rahway", "Scotch Plains"],
+  // Matches the service area on the Google Business Profile (checked 2026-12-27).
+  areaServed = ["Union", "Springfield", "Kenilworth", "Roselle Park", "Roselle", "Cranford", "Garwood", "Mountainside", "Westfield", "Hillside", "Elizabeth", "Irvington", "Maplewood", "Millburn", "Short Hills", "Summit", "Watchung"],
   description = `Martial arts classes in ${city} - Brazilian Jiu Jitsu, Muay Thai, MMA, and Kids programs at AllStar Martial Arts.`,
   latitude = 40.6925196,
   longitude = -74.2863264

@@ -228,7 +228,7 @@ export const knowledge: KItem[] = [
     sections: [
       { h: 'Hours', items: ['Monday to Friday: 9:00 AM to 9:00 PM', 'Saturday: 9:00 AM to 1:00 PM', 'Sunday: closed'] },
       { h: 'Getting there', p: 'The gym is off Route 22. From Route 22, head south on West Chestnut. It is about 10 minutes off the Garden State Parkway.' },
-      { h: 'Towns students come from', items: ['Union (in town)', 'Springfield, about 5 to 10 minutes', 'Roselle Park, about 6 minutes', 'Kenilworth, about 8 minutes', 'Cranford and Mountainside, about 10 minutes', 'Westfield and Millburn / Short Hills, about 12 minutes', 'Maplewood and Summit, about 15 minutes', 'Chatham and Livingston, about 18 minutes', 'Also Clark, Garwood, Linden, New Providence, Rahway, Scotch Plains and South Orange'] },
+      { h: 'Towns students come from', items: ['Union (in town)', 'Springfield, about 5 to 10 minutes', 'Roselle Park, about 6 minutes', 'Kenilworth, about 8 minutes', 'Cranford and Mountainside, about 10 minutes', 'Westfield and Millburn / Short Hills, about 12 minutes', 'Maplewood and Summit, about 15 minutes', 'Also Roselle, Garwood, Hillside, Elizabeth, Irvington and Watchung'] },
     ],
     faqs: [
       { q: 'Is there parking?', a: 'Yes. There is a free on-site lot, and kids drop-off and pick-up use the same lot.' },
