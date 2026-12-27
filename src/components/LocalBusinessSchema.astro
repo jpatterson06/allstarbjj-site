@@ -24,9 +24,9 @@ const {
 const schema = {
   "@context": "https://schema.org",
   "@type": "MartialArtsSchool",
-  "name": `AllStar Martial Arts - ${city}`,
+  "name": "AllStar Martial Arts",
   "description": description,
-  "url": `https://allstarbjj.com/${city.toLowerCase().replace(/\s+/g, '-')}`,
+  "url": "https://allstarbjj.com",
   "telephone": "+1-908-341-1131",
   "email": "info@allstarbjj.com",
   "image": "https://allstarbjj.com/images/adult-bjj-hero.jpg",
@@ -44,12 +44,12 @@ const schema = {
     "longitude": longitude
   },
   "hasMap": "https://maps.app.goo.gl/cBJKvZMvtEjfTgNY9",
-  "areaServed": areaServed,
+  "areaServed": areaServed.map((name) => ({ "@type": "City", "name": name, "containedInPlace": { "@type": "State", "name": "New Jersey" } })),
   "priceRange": "$$",
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "4.6",
-    "reviewCount": "192",
+    "ratingValue": "4.7",
+    "reviewCount": "207",
     "bestRating": "5",
     "worstRating": "1"
   }
